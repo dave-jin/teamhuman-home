@@ -58,6 +58,8 @@ When adding/editing team members, update **3 files**:
 Team cards are **randomly shuffled** on each page load via `shuffleTeamCards()` in `i18n.js`.
 
 ### Current Team (9 members)
+**Sireal Jeon is the team leader** (Dave, 2026-12-08) — that card carries a small `✦` (the logo's sparkle) (`.team-leader-star`) after the name. Cards are shuffled, so the star is the only leader cue; keep it on that card only.
+
 | Name | i18n Key | LinkedIn |
 |------|----------|----------|
 | Danny Kim | team.danny | /in/jydkim |
@@ -65,7 +67,7 @@ Team cards are **randomly shuffled** on each page load via `shuffleTeamCards()` 
 | Eric Kim | team.eric | /in/jaeyeonerickim |
 | Kelly Woo | team.kelly | /in/jiheewoo |
 | Rachel Lee | team.rachel | /in/rachelselee |
-| Sireal Jeon | team.sireal | /in/sijinjeon |
+| Sireal Jeon ✦ | team.sireal | /in/sijinjeon |
 | Annie Seo | team.annie | /in/ga-on-seo-8b5989165 |
 | SMU | team.smu | /in/smu00 |
 | Chloe Kim | team.chloe | /in/chaennnnnn |

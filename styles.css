@@ -376,6 +376,16 @@ img {
   color: #37210d;
 }
 
+/* Team leader mark — a single small star after the leader's name (Sireal, 2026-12-08) */
+.team-leader-star {
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 11px;
+  line-height: 1;
+  color: #37210d;
+  vertical-align: top;
+}
+
 .team-card p {
   font-family: 'Pretendard', sans-serif;
   font-size: 14px;
